@@ -1,0 +1,63 @@
+Dataset Name : Human Activity & Suspicious Behavior Video Dataset
+
+Link : https://www.kaggle.com/datasets/daudshah/video-dataset
+
+Size : 6 GB
+
+Folder Structure : 
+
+Dataset/
+  ├── train/
+  │    ├── Abuse001_x264.mp4
+  │    └── Abuse002_x264.mp4
+  │    └── Arrest037_x264.mp4
+  │    └── ....(total 940 videos in train Folder)
+  ├── test/
+  │    └── Abuse018_x264.mp4
+  │    └── Fighting019_x264.mp4
+  │    └── Normal_Videos_439_x264.mp4
+  │    └── ..... (total 200 videos in test Folder)
+  ├── valid/
+  │    └── Abuse002_x264.mp4
+  │    └── Abuse002_x264.mp4
+  │    └── ......( Total 194 Videos in valid Folder)
+  ├── lable.txt
+  ├── train.txt
+  ├── test.txt
+  ├── valid.txt
+
+
+Overall Total Videos ->  1334 videos
+
+
+Overview : 
+
+✅ Normal Human Activities
+Clapping
+Meeting and Splitting (group behavior)
+Sitting
+Standing Still
+Walking
+Walking while Reading a Book
+Walking while Using the Phone
+
+⚠️ Suspicious / Criminal Activities
+Abuse
+Arrest
+Arson
+Assault
+Burglary
+Explosion
+Fighting
+Road Accidents
+Robbery
+Shooting
+Shoplifting
+Stealing
+Vandalism
+
+📽️ Video Details
+Format: .mp4 (or your specific format)
+Duration: Varies per clip
+Resolution: Standard quality suitable for action recognition
+Labels: Each video is labeled by the activity or incident shown
